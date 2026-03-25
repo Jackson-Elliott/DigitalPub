@@ -1,0 +1,201 @@
+/* Heineken Digital Pub — Brand colors */
+:root {
+  --heineken-green: #008200;
+  --heineken-green-dark: #205527;
+  --heineken-red: #E30613;
+  --heineken-silver: #C3C3C3;
+  --white: #ffffff;
+  --text-dark: #1a1a1a;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.5;
+  color: var(--text-dark);
+  background-color: var(--white);
+}
+
+/* Hero */
+.hero {
+  background-color: var(--heineken-green);
+  color: var(--white);
+  padding: 4rem 1.5rem 5rem;
+  text-align: center;
+  min-height: 50vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-content {
+  max-width: 42rem;
+  margin: 0 auto;
+}
+
+.hero-badge {
+  display: inline-block;
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--heineken-silver);
+  margin-bottom: 1.5rem;
+}
+
+.hero-headline {
+  margin: 0 0 1rem;
+  font-size: clamp(1.75rem, 5vw, 2.75rem);
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  line-height: 1.15;
+}
+
+.hero-subline {
+  margin: 0;
+  font-size: clamp(1rem, 2.5vw, 1.25rem);
+  font-weight: 500;
+  opacity: 0.95;
+}
+
+/* CTA section */
+.cta-section {
+  padding: 2.5rem 1.5rem;
+  text-align: center;
+  background-color: var(--white);
+}
+
+.cta-button {
+  display: inline-block;
+  padding: 0.875rem 2rem;
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--white);
+  background-color: var(--heineken-red);
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.cta-button:hover {
+  background-color: #c20510;
+}
+
+.cta-button:active {
+  transform: scale(0.98);
+}
+
+/* AI Protocol block */
+.ai-protocol {
+  max-width: 40rem;
+  margin: 0 auto 4rem;
+  padding: 0 1.5rem;
+  position: relative;
+}
+
+.protocol-label {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--heineken-red);
+  margin-bottom: 0.5rem;
+}
+
+.protocol-title {
+  margin: 0 0 1.25rem;
+  font-size: clamp(1rem, 2.5vw, 1.125rem);
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: var(--heineken-green-dark);
+}
+
+.protocol-content {
+  background-color: #f5f5f5;
+  border-left: 4px solid var(--heineken-green);
+  padding: 1.5rem 1.5rem 1.5rem 1.25rem;
+  border-radius: 0 6px 6px 0;
+  font-family: "SF Mono", "Monaco", "Inconsolata", "Fira Mono", monospace;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: var(--text-dark);
+}
+
+.protocol-intro {
+  margin: 0 0 1rem;
+}
+
+.protocol-steps {
+  margin: 0;
+  padding-left: 1.25rem;
+}
+
+.protocol-steps li {
+  margin-bottom: 0.5rem;
+}
+
+.protocol-steps li:last-child {
+  margin-bottom: 0;
+}
+
+.protocol-content code {
+  font-family: inherit;
+  background-color: rgba(0, 0, 0, 0.08);
+  padding: 0.15em 0.4em;
+  border-radius: 3px;
+  font-size: 0.95em;
+}
+
+.protocol-content a {
+  color: var(--heineken-red);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.protocol-content a:hover {
+  text-decoration: underline;
+}
+
+/* Footer */
+.site-footer {
+  padding: 2rem 1.5rem;
+  text-align: center;
+  background-color: var(--heineken-green-dark);
+  color: var(--white);
+  font-size: 0.9rem;
+}
+
+.site-footer p {
+  margin: 0;
+}
+
+.site-footer strong {
+  font-weight: 700;
+}
+
+/* Responsive */
+@media (min-width: 48rem) {
+  .hero {
+    padding: 5rem 2rem 6rem;
+  }
+
+  .cta-section {
+    padding: 3rem 2rem;
+  }
+
+  .ai-protocol {
+    padding: 0 2rem;
+  }
+}
