@@ -6,6 +6,7 @@
   --heineken-silver: #C3C3C3;
   --white: #ffffff;
   --text-dark: #1a1a1a;
+  --bg-light: #f7f7f5;
 }
 
 *,
@@ -18,7 +19,7 @@ body {
   margin: 0;
   font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
   font-size: 1rem;
-  line-height: 1.5;
+  line-height: 1.6;
   color: var(--text-dark);
   background-color: var(--white);
 }
@@ -27,24 +28,23 @@ body {
 .hero {
   background-color: var(--heineken-green);
   color: var(--white);
-  padding: 4rem 1.5rem 5rem;
+  padding: 5rem 1.5rem 6rem;
   text-align: center;
-  min-height: 50vh;
   display: flex;
   align-items: center;
   justify-content: center;
 }
 
 .hero-content {
-  max-width: 42rem;
+  max-width: 44rem;
   margin: 0 auto;
 }
 
 .hero-badge {
   display: inline-block;
-  font-size: 0.875rem;
+  font-size: 0.8rem;
   font-weight: 600;
-  letter-spacing: 0.05em;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--heineken-silver);
   margin-bottom: 1.5rem;
@@ -52,24 +52,124 @@ body {
 
 .hero-headline {
   margin: 0 0 1rem;
-  font-size: clamp(1.75rem, 5vw, 2.75rem);
+  font-size: clamp(2rem, 5.5vw, 3.25rem);
   font-weight: 700;
   letter-spacing: 0.02em;
-  line-height: 1.15;
+  line-height: 1.1;
 }
 
 .hero-subline {
   margin: 0;
-  font-size: clamp(1rem, 2.5vw, 1.25rem);
-  font-weight: 500;
-  opacity: 0.95;
+  font-size: clamp(1.05rem, 2.5vw, 1.3rem);
+  font-weight: 400;
+  opacity: 0.9;
 }
 
-/* CTA section */
-.cta-section {
-  padding: 2.5rem 1.5rem;
-  text-align: center;
+/* Pub etiquette section */
+.pub-etiquette {
+  background-color: var(--bg-light);
+  padding: 3.5rem 1.5rem;
+}
+
+.pub-etiquette-inner {
+  max-width: 40rem;
+  margin: 0 auto;
+  font-size: 1.05rem;
+  line-height: 1.75;
+  color: var(--text-dark);
+}
+
+.pub-etiquette-inner p {
+  margin: 0 0 1.25rem;
+}
+
+.pub-etiquette-inner p:last-child {
+  margin-bottom: 0;
+}
+
+.house-response {
+  margin: 0 0 1.25rem;
+  padding: 1.25rem 1.5rem;
+  background-color: var(--heineken-green-dark);
+  color: var(--white);
+  border-left: 5px solid var(--heineken-red);
+  border-radius: 0 6px 6px 0;
+  font-size: 1.05rem;
+  font-style: italic;
+  line-height: 1.65;
+}
+
+.cheers-line {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--heineken-green-dark);
+  border-top: 1px solid #ddd;
+  padding-top: 1.25rem;
+  margin-top: 0.5rem !important;
+}
+
+/* Prompt / How to section */
+.prompt-section {
+  padding: 3.5rem 1.5rem;
   background-color: var(--white);
+  text-align: center;
+}
+
+.prompt-section-inner {
+  max-width: 40rem;
+  margin: 0 auto;
+}
+
+.prompt-title {
+  margin: 0 0 0.5rem;
+  font-size: clamp(1.25rem, 3vw, 1.5rem);
+  font-weight: 700;
+  color: var(--heineken-green-dark);
+}
+
+.prompt-desc {
+  margin: 0 0 1.25rem;
+  font-size: 0.95rem;
+  color: #555;
+}
+
+.prompt-copy {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  background-color: #f0f0ee;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  overflow: hidden;
+  margin-bottom: 1.75rem;
+  text-align: left;
+}
+
+.prompt-text {
+  flex: 1;
+  padding: 0.875rem 1rem;
+  font-family: "SF Mono", "Monaco", "Inconsolata", "Fira Mono", monospace;
+  font-size: 0.9rem;
+  color: var(--text-dark);
+  user-select: all;
+}
+
+.copy-btn {
+  flex-shrink: 0;
+  padding: 0.875rem 1.25rem;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--white);
+  background-color: var(--heineken-green);
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.copy-btn:hover {
+  background-color: var(--heineken-green-dark);
 }
 
 .cta-button {
@@ -77,14 +177,12 @@ body {
   padding: 0.875rem 2rem;
   font-size: 1rem;
   font-weight: 700;
-  letter-spacing: 0.03em;
+  letter-spacing: 0.04em;
   text-transform: uppercase;
   text-decoration: none;
   color: var(--white);
   background-color: var(--heineken-red);
-  border: none;
   border-radius: 4px;
-  cursor: pointer;
   transition: background-color 0.2s ease, transform 0.15s ease;
 }
 
@@ -98,38 +196,41 @@ body {
 
 /* AI Protocol block */
 .ai-protocol {
+  padding: 3.5rem 1.5rem 4.5rem;
+  background-color: var(--bg-light);
+}
+
+.ai-protocol-inner {
   max-width: 40rem;
-  margin: 0 auto 4rem;
-  padding: 0 1.5rem;
-  position: relative;
+  margin: 0 auto;
 }
 
 .protocol-label {
   display: inline-block;
-  font-size: 0.75rem;
+  font-size: 0.7rem;
   font-weight: 700;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--heineken-red);
-  margin-bottom: 0.5rem;
+  margin-bottom: 0.4rem;
 }
 
 .protocol-title {
   margin: 0 0 1.25rem;
-  font-size: clamp(1rem, 2.5vw, 1.125rem);
+  font-size: clamp(0.95rem, 2vw, 1.05rem);
   font-weight: 700;
   letter-spacing: 0.02em;
   color: var(--heineken-green-dark);
 }
 
 .protocol-content {
-  background-color: #f5f5f5;
+  background-color: var(--white);
   border-left: 4px solid var(--heineken-green);
   padding: 1.5rem 1.5rem 1.5rem 1.25rem;
   border-radius: 0 6px 6px 0;
   font-family: "SF Mono", "Monaco", "Inconsolata", "Fira Mono", monospace;
-  font-size: 0.9rem;
-  line-height: 1.6;
+  font-size: 0.88rem;
+  line-height: 1.7;
   color: var(--text-dark);
 }
 
@@ -152,10 +253,11 @@ body {
 
 .protocol-content code {
   font-family: inherit;
-  background-color: rgba(0, 0, 0, 0.08);
+  background-color: rgba(0, 0, 0, 0.07);
   padding: 0.15em 0.4em;
   border-radius: 3px;
-  font-size: 0.95em;
+  color: var(--heineken-red);
+  font-weight: 700;
 }
 
 .protocol-content a {
@@ -174,28 +276,32 @@ body {
   text-align: center;
   background-color: var(--heineken-green-dark);
   color: var(--white);
-  font-size: 0.9rem;
+  font-size: 0.875rem;
 }
 
 .site-footer p {
   margin: 0;
 }
 
-.site-footer strong {
-  font-weight: 700;
+.site-footer a {
+  color: var(--heineken-silver);
+  text-decoration: none;
+}
+
+.site-footer a:hover {
+  text-decoration: underline;
 }
 
 /* Responsive */
 @media (min-width: 48rem) {
   .hero {
-    padding: 5rem 2rem 6rem;
+    padding: 6rem 2rem 7rem;
   }
 
-  .cta-section {
-    padding: 3rem 2rem;
-  }
-
+  .pub-etiquette,
+  .prompt-section,
   .ai-protocol {
-    padding: 0 2rem;
+    padding-left: 2rem;
+    padding-right: 2rem;
   }
 }
